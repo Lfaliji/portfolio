@@ -1,34 +1,37 @@
+import { Link } from "react-router";
+
 import dictionaryApp from "../assets/images/dictionary-search-engine.png";
 import weatherApp from "../assets/images/weather-search-engine.png";
 import responsiveLandingPageApp from "../assets/images/responsive-landing-page.png";
 import responsivePortfolioApp from "../assets/images/responsive-portfolio.png";
 import challengeGeneratorApp from "../assets/images/ai-daily-challenge-generator.png";
 import worldClockApp from "../assets/images/world-clock.png";
+import "./Home.css";
 
 export default function Home() {
   return (
     <div className="Home">
       <header>
-        <h2 className="mt-3">👋 Hi I am</h2>
+        <h2 className="mt-3">👋 Hi, I am</h2>
         <h1>Chadia Lfaliji</h1>
-        <h3>🇧🇪 Front-end developer, based in Europe</h3>
+        <h3>🇧🇪 Front-end developer, based in Belgium</h3>
       </header>
       <main>
         <div className="navigation-links mb-5">
-          <a
-            href="/about.html#contact"
+          <Link
+            to="/contact"
             className="btn btn-light"
             title="Contact Chadia Lfaliji"
           >
             Contact me
-          </a>
-          <a
-            href="/about.html"
+          </Link>
+          <Link
+            to="/about"
             className="btn btn-light"
             title="About Chadia Lfaliji"
           >
             About me
-          </a>
+          </Link>
         </div>
         <div className="mobile-resizing">
           <div className="row mb-5">
