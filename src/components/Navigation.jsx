@@ -2,7 +2,7 @@ import { NavLink } from "react-router";
 
 export default function Navigation() {
   return (
-    <nav className="Navigation navbar navbar-expand-lg navbar-light bg-light">
+    <nav className="Navigation navbar navbar-expand-lg navbar-light bg-light fixed-top">
       <div className="container-fluid">
         <NavLink className="navbar-brand" to="/">
           Portfolio
