@@ -1,0 +1,19 @@
+.Contact h1 {
+  padding: 50px 0 10px 0;
+}
+
+.Contact p {
+  margin: 0 auto;
+  max-width: 580px;
+  padding-bottom: 10px;
+}
+
+.Contact .contact-link {
+  color: #6c757d;
+  text-decoration: none;
+}
+
+.Contact .contact-link:hover {
+  color: #343a40;
+  text-decoration: underline;
+}

@@ -2,9 +2,9 @@ import { NavLink } from "react-router";
 
 export default function Navigation() {
   return (
-    <nav className="Navigation navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <nav className="Navigation navbar navbar-expand-lg navbar-light bg-light sticky-top">
       <div className="container-fluid">
-        <NavLink className="navbar-brand" to="/">
+        <NavLink className="navbar-brand" to="/" title="Portfolio">
           Portfolio
         </NavLink>
 
@@ -22,19 +22,19 @@ export default function Navigation() {
 
         <div className="collapse navbar-collapse" id="navbarNavAltMarkup">
           <div className="navbar-nav">
-            <NavLink className="nav-link" to="/">
+            <NavLink className="nav-link" to="/" title="Homepage">
               Home
             </NavLink>
 
-            <NavLink className="nav-link" to="/about">
+            <NavLink className="nav-link" to="/about" title="About">
               About
             </NavLink>
 
-            <NavLink className="nav-link" to="/projects">
+            <NavLink className="nav-link" to="/projects" title="Projects">
               Projects
             </NavLink>
 
-            <NavLink className="nav-link" to="/contact">
+            <NavLink className="nav-link" to="/contact" title="Contact me">
               Contact
             </NavLink>
           </div>

@@ -1,0 +1,22 @@
+.About h1 {
+  text-align: left;
+}
+
+.About h2 {
+  text-align: left;
+  padding: 10px 0 20px 0;
+  font-size: 28px;
+}
+
+.About h3 {
+  text-align: left;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.About .profile-photo {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  border-radius: 8px;
+}
