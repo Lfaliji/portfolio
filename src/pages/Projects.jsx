@@ -11,7 +11,7 @@ export default function Projects() {
   return (
     <div className="Projects">
       <header>
-        <h1>Featured projects</h1>
+        <h1 className="mb-2">Featured projects</h1>
         <p>
           A selection of projects developed during my SheCodes front-end
           development programme, showcasing my technical skills and progression

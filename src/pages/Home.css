@@ -48,6 +48,12 @@ h3 {
   aspect-ratio: 16 / 10;
   object-fit: contain;
   object-position: top;
+  display: block;
+  transition: transform 200ms ease-in-out;
+}
+
+.Home .project-preview .project-image:hover {
+  transform: scale(1.05);
 }
 
 .Home .project-preview h3 {

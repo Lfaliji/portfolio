@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <div className="Home">
       <header>
-        <h2 className="mt-3">👋 Hi, I am</h2>
+        <h2 className="mt-3">👋🏽 Hi, I am</h2>
         <h1>Chadia Lfaliji</h1>
         <h3>A Junior Front-end Developer, based in Belgium</h3>
       </header>
@@ -34,7 +34,7 @@ export default function Home() {
           </Link>
         </div>
         <section className="project-preview container">
-          <h2 className="text-center">My development journey</h2>
+          <h2 className="text-center">My development journey👩🏽‍💻</h2>
 
           <p className="text-center mb-5">
             🔎Explore a selection of projects that I have built during my

@@ -8,8 +8,8 @@ export default function About() {
         <div className="col-md-8">
           <h1>About me</h1>
           <p>
-            A junior front-end developer based in Belgium, with a background in
-            multilingual communication.
+            I am a junior front-end developer based in Belgium, with a
+            background in multilingual communication.
           </p>
 
           <p>
@@ -41,7 +41,7 @@ export default function About() {
       </section>
 
       <section className="technical-toolkit">
-        <h2 >My technical toolkit 🛠️</h2>
+        <h2>My technical toolkit 🛠️</h2>
 
         <div className="row g-4">
           <div className="col-md-6">
