@@ -44,56 +44,68 @@ export default function Home() {
           <div className="row g-4">
             <div className="col-12 col-md-6 col-lg-4">
               <h3>Dictionary Search Engine</h3>
-              <img
-                src={dictionaryApp}
-                alt="Dictionary Search Engine screenshot"
-                className="img-fluid rounded project-image"
-              />
+              <Link to="/projects#dictionary">
+                <img
+                  src={dictionaryApp}
+                  alt="Dictionary Search Engine screenshot"
+                  className="img-fluid rounded project-image"
+                />
+              </Link>
             </div>
 
             <div className="col-12 col-md-6 col-lg-4">
               <h3>Weather Search Engine</h3>
-              <img
-                src={weatherApp}
-                alt="Weather Search Engine screenshot"
-                className="img-fluid rounded project-image"
-              />
+              <Link to="/projects#weather">
+                <img
+                  src={weatherApp}
+                  alt="Weather Search Engine screenshot"
+                  className="img-fluid rounded project-image"
+                />
+              </Link>
             </div>
 
             <div className="col-12 col-md-6 col-lg-4">
               <h3>Responsive Landing Page</h3>
-              <img
-                src={responsiveLandingPageApp}
-                alt="Responsive Landing Page screenshot"
-                className="img-fluid rounded project-image"
-              />
+              <Link to="/projects#landingpage">
+                <img
+                  src={responsiveLandingPageApp}
+                  alt="Responsive Landing Page screenshot"
+                  className="img-fluid rounded project-image"
+                />
+              </Link>
             </div>
 
             <div className="col-12 col-md-6 col-lg-4">
               <h3>Responsive Portfolio</h3>
-              <img
-                src={responsivePortfolioApp}
-                alt="Responsive Portfolio screenshot"
-                className="img-fluid rounded project-image"
-              />
+              <Link to="/projects#portfoliopage">
+                <img
+                  src={responsivePortfolioApp}
+                  alt="Responsive Portfolio screenshot"
+                  className="img-fluid rounded project-image"
+                />
+              </Link>
             </div>
 
             <div className="col-12 col-md-6 col-lg-4">
               <h3>AI Daily Challenge Generator</h3>
-              <img
-                src={challengeGeneratorApp}
-                alt="AI Daily Challenge Generator screenshot"
-                className="img-fluid rounded project-image"
-              />
+              <Link to="projects#challenge">
+                <img
+                  src={challengeGeneratorApp}
+                  alt="AI Daily Challenge Generator screenshot"
+                  className="img-fluid rounded project-image"
+                />
+              </Link>
             </div>
 
             <div className="col-12 col-md-6 col-lg-4">
               <h3>World Clock</h3>
-              <img
-                src={worldClockApp}
-                alt="World Clock screenshot"
-                className="img-fluid rounded project-image"
-              />
+              <Link to="/projects#clock">
+                <img
+                  src={worldClockApp}
+                  alt="World Clock screenshot"
+                  className="img-fluid rounded project-image"
+                />
+              </Link>
             </div>
           </div>
 

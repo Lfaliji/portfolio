@@ -1,3 +1,6 @@
+import { useEffect } from "react";
+import { useLocation } from "react-router";
+
 import dictionaryApp from "../assets/images/dictionary-search-engine.png";
 import weatherApp from "../assets/images/weather-search-engine.png";
 import responsiveLandingPageApp from "../assets/images/responsive-landing-page.png";
@@ -8,6 +11,16 @@ import worldClockApp from "../assets/images/world-clock.png";
 import "./Projects.css";
 
 export default function Projects() {
+  const { hash } = useLocation();
+
+  useEffect(() => {
+    if (hash) {
+      document.getElementById(hash.slice(1))?.scrollIntoView({
+        behavior: "smooth",
+      });
+    }
+  }, [hash]);
+
   return (
     <div className="Projects">
       <header>
@@ -20,7 +33,7 @@ export default function Projects() {
       </header>
 
       <main className="mobile-resizing">
-        <div className="row project-section align-items-start">
+        <div className="row project-section align-items-start" id="dictionary">
           <div className="col-md-6 d-none d-md-block">
             <img
               src={dictionaryApp}
@@ -57,7 +70,7 @@ export default function Projects() {
 
         <hr />
 
-        <div className="row project-section align-items-start">
+        <div className="row project-section align-items-start" id="weather">
           <div className="col-md-6 d-none d-md-block">
             <img
               src={weatherApp}
@@ -95,7 +108,7 @@ export default function Projects() {
 
         <hr />
 
-        <div className="row project-section align-items-start">
+        <div className="row project-section align-items-start" id="landingpage">
           <div className="col-md-6 d-none d-md-block">
             <img
               src={responsiveLandingPageApp}
@@ -133,7 +146,10 @@ export default function Projects() {
 
         <hr />
 
-        <div className="row project-section align-items-start">
+        <div
+          className="row project-section align-items-start"
+          id="portfoliopage"
+        >
           <div className="col-md-6 d-none d-md-block">
             <img
               src={responsivePortfolioApp}
@@ -171,7 +187,7 @@ export default function Projects() {
 
         <hr />
 
-        <div className="row project-section align-items-start">
+        <div className="row project-section align-items-start" id="challenge">
           <div className="col-md-6 d-none d-md-block">
             <img
               src={challengeGeneratorApp}
@@ -209,7 +225,7 @@ export default function Projects() {
 
         <hr />
 
-        <div className="row project-section align-items-start">
+        <div className="row project-section align-items-start" id="clock">
           <div className="col-md-6 d-none d-md-block">
             <img
               src={worldClockApp}
