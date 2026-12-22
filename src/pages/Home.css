@@ -1,3 +1,15 @@
+h1 {
+  font-size: 60px;
+}
+
+h2 {
+  font-size: 40px;
+}
+
+h3 {
+  font-size: 30px;
+}
+
 h1,
 h2,
 h3 {
@@ -6,7 +18,7 @@ h3 {
 }
 
 .Home header {
-  padding: 70px;
+  padding-top: 70px;
 }
 .navigation-links {
   display: flex;
@@ -14,7 +26,7 @@ h3 {
 }
 
 .navigation-links a {
-  margin: 20px;
+  margin: 60px;
   border-radius: 4px;
   padding: 20px 15px;
   text-transform: capitalize;
@@ -41,6 +53,10 @@ h3 {
   color: #f8f9fa;
   background-color: #343a40;
   border-color: #343a40;
+}
+
+.project-preview h2 {
+  margin-top: 100px;
 }
 
 .Home .project-preview .project-image {

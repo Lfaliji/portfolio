@@ -17,7 +17,7 @@ export default function Home() {
         <h3>A Junior Front-end Developer, based in Belgium</h3>
       </header>
       <main>
-        <div className="navigation-links mb-5">
+        <div className="navigation-links ">
           <Link
             to="/contact"
             className="contact btn btn-light"
