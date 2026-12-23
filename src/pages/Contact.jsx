@@ -50,6 +50,16 @@ export default function Contact() {
             GitHub
           </a>
         </div>
+        <div className="col-md-auto ">
+          <a
+            href="https://www.shecodes.io/coders/159456-chadia-lfaliji"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="contact-link"
+          >
+            SheCodes
+          </a>
+        </div>
       </div>
     </div>
   );
