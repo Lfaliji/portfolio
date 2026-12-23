@@ -1,0 +1,25 @@
+.Footer {
+  background-color: #f8f9fa;
+  color: #6c757d;
+  font-size: 14px;
+  border-top: 1px solid #dee2e6;
+}
+
+.Footer a {
+  color: #343a40;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 200ms ease-in-out;
+}
+
+.Footer a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+@media (max-width: 767.98px) {
+  .Footer {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+}
