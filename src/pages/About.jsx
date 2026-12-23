@@ -41,7 +41,7 @@ export default function About() {
       </section>
 
       <section className="technical-toolkit">
-        <h2 className="mb-2">My technical toolkit 🛠️</h2>
+        <h2 className="mb-2">My technical toolkit</h2>
 
         <div className="row g-4">
           <div className="col-md-6">

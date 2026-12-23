@@ -2,10 +2,6 @@
   font-size: 60px;
 }
 
-.Home h2 {
-  font-size: 40px;
-}
-
 .Home h3 {
   font-size: 30px;
 }
@@ -79,10 +75,6 @@
 @media (max-width: 767.98px) {
   .Home h1 {
     font-size: 36px;
-  }
-
-  .Home h2 {
-    font-size: 24px;
   }
 
   .Home h3 {
