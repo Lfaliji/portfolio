@@ -11,13 +11,13 @@ import "./Home.css";
 export default function Home() {
   return (
     <div className="Home">
-      <header>
+      <header className="px-3">
         <h2 className="mt-3">👋🏽 Hi, I am</h2>
         <h1>Chadia Lfaliji</h1>
         <h3>A Junior Front-end Developer, based in Belgium</h3>
       </header>
       <main>
-        <div className="navigation-links ">
+        <div className="navigation-links d-flex flex-nowrap justify-content-center gap-3 gap-md-5 px-3 my-4 my-md-5">
           <Link
             to="/contact"
             className="contact btn btn-light"
@@ -33,7 +33,7 @@ export default function Home() {
             About me
           </Link>
         </div>
-        <section className="project-preview container">
+        <section className="project-preview container px-4 px-md-3">
           <h2 className="text-center">My development journey👩🏽‍💻</h2>
 
           <p className="text-center mb-5">
@@ -41,7 +41,7 @@ export default function Home() {
             SheCodes front-end development programme
           </p>
 
-          <div className="row g-4">
+          <div className="row g-5 g-md-4">
             <div className="col-12 col-md-6 col-lg-4">
               <h3>Dictionary Search Engine</h3>
               <Link to="/projects#dictionary">
@@ -88,7 +88,7 @@ export default function Home() {
 
             <div className="col-12 col-md-6 col-lg-4">
               <h3>AI Daily Challenge Generator</h3>
-              <Link to="projects#challenge">
+              <Link to="/projects#challenge">
                 <img
                   src={challengeGeneratorApp}
                   alt="AI Daily Challenge Generator screenshot"

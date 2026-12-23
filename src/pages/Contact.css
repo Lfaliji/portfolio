@@ -17,3 +17,18 @@
   color: #343a40;
   text-decoration: underline;
 }
+
+@media (max-width: 767.98px) {
+  .Contact h1 {
+    font-size: 32px;
+    padding: 30px 0 15px;
+  }
+
+  .Contact p {
+    line-height: 1.7;
+  }
+
+  .Contact {
+    padding-bottom: 30px;
+  }
+}

@@ -3,8 +3,8 @@ import profilePhoto from "../assets/images/profile-picture.jpg";
 
 export default function About() {
   return (
-    <main className="About container py-5">
-      <section className="row align-items-start g-5 mb-5">
+    <main className="About container px-4 px-md-3 py-4 py-md-5">
+      <section className="row align-items-start g-4 g-md-5 mb-5">
         <div className="col-md-8">
           <h1>About me</h1>
           <p>
@@ -31,7 +31,7 @@ export default function About() {
           </p>
         </div>
 
-        <div className="col-md-4 text-center">
+        <div className="col-md-4">
           <img
             src={profilePhoto}
             alt="Chadia Lfaliji"
@@ -41,7 +41,7 @@ export default function About() {
       </section>
 
       <section className="technical-toolkit">
-        <h2>My technical toolkit 🛠️</h2>
+        <h2 className="mb-2">My technical toolkit 🛠️</h2>
 
         <div className="row g-4">
           <div className="col-md-6">

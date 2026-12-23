@@ -2,14 +2,14 @@ import "./Contact.css";
 
 export default function Contact() {
   return (
-    <div className="Contact">
+    <div className="Contact px-4 text-center">
       <h1>Let's connect! 🤝</h1>
       <p>
         I am currently seeking junior front-end development opportunities where
         I can apply my skills, contribute to a team and continue growing as a
         developer.
       </p>
-      <div className="row justify-content-center gx-4">
+      <div className="row justify-content-center gx-4 gy-3 mt-3">
         <div className="col-md-auto ">
           <a
             href="mailto:chadia.lfaliji@gmail.com"
