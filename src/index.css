@@ -1,1 +1,4 @@
-
+:root {
+  --bs-body-font-family: "Outfit", sans-serif;
+  --bs-body-font-weight: 300;
+}
