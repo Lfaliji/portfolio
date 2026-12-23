@@ -21,7 +21,7 @@ export default function Footer() {
       </a>{" "}
       and hosted on{" "}
       <a
-        href="https://chadia-lfaliji.netlify.app/"
+        href="https://chadialfaliji.com/"
         target="_blank"
         rel="noopener noreferrer"
       >
