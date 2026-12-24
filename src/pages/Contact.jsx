@@ -3,6 +3,7 @@ import "./Contact.css";
 export default function Contact() {
   return (
     <div className="Contact px-4 text-center">
+      <title>Contact | Chadia Lfaliji</title>
       <h1>Let's connect! 🤝</h1>
       <p>
         I am currently seeking junior front-end development opportunities where

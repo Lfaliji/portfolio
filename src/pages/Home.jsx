@@ -13,7 +13,7 @@ export default function Home() {
     <div className="Home">
       <header className="px-3">
         <h1>Chadia Lfaliji</h1>
-        <h3>A Junior Front-end Developer, based in Belgium</h3>
+        <h3>Junior Front-end Developer, based in Belgium</h3>
       </header>
       <main>
         <div className="navigation-links d-flex flex-nowrap justify-content-center gap-3 gap-md-5 px-3 my-4 my-md-5">

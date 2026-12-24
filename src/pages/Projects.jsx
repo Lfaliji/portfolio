@@ -24,6 +24,7 @@ export default function Projects() {
   return (
     <div className="Projects">
       <header>
+        <title>Projects | Chadia Lfaliji</title>
         <h1 className="mb-2">Featured projects</h1>
         <p>
           A selection of projects developed during my SheCodes front-end

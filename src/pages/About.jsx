@@ -4,6 +4,7 @@ import profilePhoto from "../assets/images/profile-picture.jpg";
 export default function About() {
   return (
     <main className="About container px-4 px-md-3 py-4 py-md-5">
+      <title>About Me | Chadia Lfaliji</title>
       <section className="row align-items-start g-4 g-md-5 mb-5">
         <div className="col-md-8">
           <h1>About me</h1>
