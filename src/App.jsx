@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import { Routes, Route } from "react-router";
 import Navigation from "./components/Navigation";
 import Footer from "./components/Footer";
@@ -8,9 +9,23 @@ import Contact from "./pages/Contact";
 import "./App.css";
 
 export default function App() {
+  const [theme, setTheme] = useState("light");
+
+  useEffect(() => {
+    document.documentElement.setAttribute("data-bs-theme", theme);
+  }, [theme]);
+
+  function toggleTheme() {
+    if (theme === "light") {
+      setTheme("dark");
+    } else {
+      setTheme("light");
+    }
+  }
+
   return (
     <div className="App">
-      <Navigation />
+      <Navigation theme={theme} toggleTheme={toggleTheme} />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />

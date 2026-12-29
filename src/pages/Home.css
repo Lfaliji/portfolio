@@ -29,9 +29,21 @@
   border-color: #343a40;
 }
 
+[data-bs-theme="dark"] .Home .navigation-links .contact:hover {
+  color: #343a40;
+  background-color: #f8f9fa;
+  border-color: #f8f9fa;
+}
+
 .Home .navigation-links .contact:not(:hover) {
   color: #343a40;
   background-color: #f8f9fa;
+}
+
+[data-bs-theme="dark"] .Home .navigation-links .contact:not(:hover) {
+  color: #f8f9fa;
+  background-color: #343a40;
+  border-color: transparent;
 }
 
 .Home .navigation-links .about:hover {
@@ -40,10 +52,22 @@
   border-color: transparent;
 }
 
+[data-bs-theme="dark"] .Home .navigation-links .about:hover {
+  color: #f8f9fa;
+  background-color: #343a40;
+  border-color: transparent;
+}
+
 .Home .navigation-links .about:not(:hover) {
   color: #f8f9fa;
   background-color: #343a40;
-  border-color: #343a40;
+  border-color: transparent;
+}
+
+[data-bs-theme="dark"] .Home .navigation-links .about:not(:hover) {
+  color: #343a40;
+  background-color: #f8f9fa;
+  border-color: transparent;
 }
 
 .Home .project-preview h2 {
@@ -70,6 +94,22 @@
   margin-bottom: 15px;
   text-align: center;
   color: #495057;
+}
+
+[data-bs-theme="dark"] .Home .project-preview h3 {
+  color: #adb5bd;
+}
+
+[data-bs-theme="dark"] .Home .btn-dark {
+  color: #343a40;
+  background-color: #f8f9fa;
+  border-color: transparent;
+}
+
+[data-bs-theme="dark"] .Home .btn-dark:hover {
+  color: #f8f9fa;
+  background-color: #343a40;
+  border-color: transparent;
 }
 
 @media (max-width: 767.98px) {

@@ -2,3 +2,18 @@
   --bs-body-font-family: "Outfit", sans-serif;
   --bs-body-font-weight: 300;
 }
+
+/* Dark mode navigation */
+
+[data-bs-theme="dark"] .Navigation .navbar-brand {
+  color: #ffffff;
+}
+
+[data-bs-theme="dark"] .Navigation .nav-link {
+  color: #dee2e6;
+}
+
+[data-bs-theme="dark"] .Navigation .nav-link:hover,
+[data-bs-theme="dark"] .Navigation .nav-link.active {
+  color: #ffffff;
+}

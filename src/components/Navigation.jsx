@@ -1,8 +1,8 @@
 import { NavLink } from "react-router";
 
-export default function Navigation() {
+export default function Navigation({ theme, toggleTheme }) {
   return (
-    <nav className="Navigation navbar navbar-expand-lg navbar-light bg-light sticky-top">
+    <nav className="Navigation navbar navbar-expand-lg bg-body-tertiary sticky-top">
       <div className="container-fluid">
         <NavLink className="navbar-brand" to="/" title="Portfolio">
           Portfolio
@@ -38,6 +38,14 @@ export default function Navigation() {
               Contact
             </NavLink>
           </div>
+          <button
+            type="button"
+            className="btn btn-outline-secondary ms-lg-auto mt-3 mt-lg-0"
+            onClick={toggleTheme}
+            aria-label="Toggle color theme"
+          >
+            {theme === "light" ? "🌙" : "☀️"}
+          </button>
         </div>
       </div>
     </nav>
