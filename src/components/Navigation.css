@@ -1,0 +1,7 @@
+.Navigation .material-symbols-outlined {
+  color: #495057;
+}
+
+[data-bs-theme="dark"] .Navigation .material-symbols-outlined {
+  color: #dee2e6;
+}

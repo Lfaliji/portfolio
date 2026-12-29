@@ -1,5 +1,7 @@
 import { NavLink } from "react-router";
 
+import "./Navigation.css";
+
 export default function Navigation({ theme, toggleTheme }) {
   return (
     <nav className="Navigation navbar navbar-expand-lg bg-body-tertiary sticky-top">
@@ -40,11 +42,13 @@ export default function Navigation({ theme, toggleTheme }) {
           </div>
           <button
             type="button"
-            className="btn btn-outline-secondary ms-lg-auto mt-3 mt-lg-0"
+            className="btn btn-outline-secondary border-0 ms-lg-auto mt-3 mt-lg-0"
             onClick={toggleTheme}
             aria-label="Toggle color theme"
           >
-            {theme === "light" ? "🌙" : "☀️"}
+            <span className="material-symbols-outlined">
+              {theme === "light" ? "dark_mode" : "light_mode"}
+            </span>
           </button>
         </div>
       </div>
