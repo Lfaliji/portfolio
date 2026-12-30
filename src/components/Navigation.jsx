@@ -45,6 +45,9 @@ export default function Navigation({ theme, toggleTheme }) {
             className="btn btn-outline-secondary border-0 ms-lg-auto mt-3 mt-lg-0"
             onClick={toggleTheme}
             aria-label="Toggle color theme"
+            title={
+              theme === "light" ? "Switch to dark mode" : "Switch to light mode"
+            }
           >
             <span className="material-symbols-outlined">
               {theme === "light" ? "dark_mode" : "light_mode"}
