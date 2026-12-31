@@ -4,7 +4,18 @@ import { useTranslation } from "react-i18next";
 import "./Navigation.css";
 
 export default function Navigation({ theme, toggleTheme }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+
+  const languages = {
+    en: "English",
+    nl: "Nederlands",
+    fr: "Français",
+    es: "Español",
+  };
+
+  function changeLanguage(language) {
+    i18n.changeLanguage(language);
+  }
 
   return (
     <nav className="Navigation navbar navbar-expand-lg bg-body-tertiary sticky-top">
@@ -63,21 +74,74 @@ export default function Navigation({ theme, toggleTheme }) {
               {t("navigation.contact")}
             </NavLink>
           </div>
-          <button
-            type="button"
-            className="btn btn-outline-secondary border-0 ms-lg-auto mt-3 mt-lg-0"
-            onClick={toggleTheme}
-            aria-label={t("navigation.toggleTheme")}
-            title={
-              theme === "light"
-                ? t("navigation.switchToDark")
-                : t("navigation.switchToLight")
-            }
-          >
-            <span className="material-symbols-outlined">
-              {theme === "light" ? "dark_mode" : "light_mode"}
-            </span>
-          </button>
+          <div className="d-flex align-items-center gap-2 ms-lg-auto mt-3 mt-lg-0">
+            <div className="dropdown">
+              <button
+                type="button"
+                className="btn btn-outline-secondary border-0 dropdown-toggle d-flex align-items-center gap-2"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+                aria-label={t("navigation.changeLanguage")}
+                title={t("navigation.changeLanguage")}
+              >
+                <span className="material-symbols-outlined">language</span>
+                {languages[i18n.language]}
+              </button>
+              <ul className="dropdown-menu dropdown-menu-lg-end">
+                <li>
+                  <button
+                    type="button"
+                    className="dropdown-item"
+                    onClick={() => changeLanguage("en")}
+                  >
+                    English
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    className="dropdown-item"
+                    onClick={() => changeLanguage("nl")}
+                  >
+                    Nederlands
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    className="dropdown-item"
+                    onClick={() => changeLanguage("fr")}
+                  >
+                    Français
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    className="dropdown-item"
+                    onClick={() => changeLanguage("es")}
+                  >
+                    Español
+                  </button>
+                </li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              className="btn btn-outline-secondary border-0 ms-lg-auto mt-3 mt-lg-0"
+              onClick={toggleTheme}
+              aria-label={t("navigation.toggleTheme")}
+              title={
+                theme === "light"
+                  ? t("navigation.switchToDark")
+                  : t("navigation.switchToLight")
+              }
+            >
+              <span className="material-symbols-outlined">
+                {theme === "light" ? "dark_mode" : "light_mode"}
+              </span>
+            </button>
+          </div>
         </div>
       </div>
     </nav>
