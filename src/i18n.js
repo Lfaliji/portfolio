@@ -13,7 +13,7 @@ i18n.use(initReactI18next).init({
     fr: { translation: fr },
     nl: { translation: nl },
   },
-  lng: "en",
+  lng: localStorage.getItem("language") || "en",
   fallbackLng: "en",
   interpolation: {
     escapeValue: false,

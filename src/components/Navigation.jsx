@@ -15,6 +15,7 @@ export default function Navigation({ theme, toggleTheme }) {
 
   function changeLanguage(language) {
     i18n.changeLanguage(language);
+    localStorage.setItem("language", language);
   }
 
   return (
