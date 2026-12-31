@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { NavLink } from "react-router";
 import { useTranslation } from "react-i18next";
 
@@ -5,6 +6,13 @@ import "./Navigation.css";
 
 export default function Navigation({ theme, toggleTheme }) {
   const { t, i18n } = useTranslation();
+
+  useEffect(
+    function () {
+      document.documentElement.lang = i18n.language;
+    },
+    [i18n.language],
+  );
 
   const languages = {
     en: "English",
