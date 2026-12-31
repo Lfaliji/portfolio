@@ -1,0 +1,107 @@
+{
+  "navigation": {
+    "portfolio": "Portfolio",
+    "toggleNavigation": "Toggle navigation",
+    "home": "Home",
+    "homeTooltip": "Homepage",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact",
+    "toggleTheme": "Toggle color theme",
+    "switchToDark": "Switch to dark mode",
+    "switchToLight": "Switch to light mode"
+  },
+
+  "home": {
+    "subtitle": "Junior Front-end Developer, based in Belgium",
+    "contactButton": "Contact me",
+    "contactTooltip": "Contact Chadia Lfaliji",
+    "aboutButton": "About me",
+    "aboutTooltip": "About Chadia Lfaliji",
+    "projectsHeading": "My development journey",
+    "projectsIntro": "Explore a selection of projects that I have built during my SheCodes front-end development programme",
+    "projectsButton": "View project details & live demos",
+    "projectsTooltip": "Explore my front-end development projects"
+  },
+  "projects": {
+    "pageTitle": "Projects | Chadia Lfaliji",
+    "heading": "Featured projects",
+    "intro": "A selection of projects developed during my SheCodes front-end development program, showcasing my technical skills and progression as a developer.",
+    "technologies": "Technologies:",
+    "launchButton": "Launch project",
+    "dictionary": {
+      "title": "Dictionary Search Engine",
+      "alt": "Dictionary Search Engine screenshot",
+      "description": "An interactive dictionary application that allows users to explore word definitions, pronunciations, synonyms, examples and related images through a single search.",
+      "technologies": "HTML, CSS, JavaScript, React, Bootstrap, Vite, Axios, SheCodes Dictionary API and Pixabay API.",
+      "launchTooltip": "Launch Dictionary Search Engine"
+    },
+    "weather": {
+      "title": "Weather Search Engine",
+      "alt": "Weather Search Engine screenshot",
+      "description": "An interactive weather application providing real-time weather conditions, temperature, local time and multi-day forecasts for cities worldwide.",
+      "technologies": "HTML, CSS, JavaScript, React, Bootstrap, Vite, Axios, SheCodes Weather API, Moment Timezone, TZ Lookup and React Animated Weather.",
+      "launchTooltip": "Launch Weather Search Engine"
+    },
+    "landingpage": {
+      "title": "Responsive Landing Page",
+      "alt": "Responsive Landing Page screenshot",
+      "description": "A responsive landing page combining modern web design with a structured layout, intuitive navigation and a seamless experience across different screen sizes.",
+      "technologies": "HTML, CSS, CSS Grid, media queries and Google Maps embeds, incorporating responsive design, semantic HTML and SEO optimization.",
+      "launchTooltip": "Launch Responsive Landing Page"
+    },
+    "portfoliopage": {
+      "title": "Responsive Portfolio",
+      "alt": "Responsive Portfolio screenshot",
+      "description": "A responsive portfolio website showcasing projects, technical skills and professional achievements through a clean and accessible interface.",
+      "technologies": "HTML, CSS, Bootstrap, Google Fonts and Font Awesome, incorporating responsive design, multi-page navigation and SEO optimization.",
+      "launchTooltip": "Launch Responsive Portfolio"
+    },
+    "challenge": {
+      "title": "AI Daily Challenge Generator",
+      "alt": "AI Daily Challenge Generator screenshot",
+      "description": "An AI-powered application that generates daily challenges to inspire personal growth, creativity and motivation through an interactive user experience.",
+      "technologies": "HTML, CSS, Vanilla JavaScript, Axios and SheCodes AI API, incorporating AI prompt engineering and DOM manipulation.",
+      "launchTooltip": "Launch AI Daily Challenge Generator"
+    },
+    "clock": {
+      "title": "World Clock",
+      "alt": "World Clock screenshot",
+      "description": "A world clock application that allows users to explore the current date and time across different cities and time zones worldwide.",
+      "technologies": "HTML, CSS, Vanilla JavaScript, Moment.js and Moment Timezone, incorporating DOM manipulation, event handling and real-time updates.",
+      "launchTooltip": "Launch World Clock"
+    }
+  },
+  "about": {
+    "pageTitle": "About Me | Chadia Lfaliji",
+    "heading": "About me",
+    "intro": "I am a junior front-end developer based in Belgium, with a background in multilingual communication.",
+    "background": "I have always enjoyed learning new languages to express ideas and connect with others. To me, coding is another language — one that brings ideas to life through technology.",
+    "education": "Through SheCodes, I have developed practical skills in building responsive and interactive web applications. I enjoy combining creativity with logical thinking, exploring new technologies and challenging myself.",
+    "motivation": "I am eager to continue learning, collaborate with experienced developers and grow professionally in front-end development.",
+    "toolkit": {
+      "heading": "My technical toolkit",
+      "frontend": "Front-end development",
+      "tools": "Development tools & deployment",
+      "practices": "Web development practices",
+      "responsiveDesign": "Responsive web design",
+      "aiIntegration": "AI API integration",
+      "seo": "SEO optimization",
+      "additional": "Additional knowledge",
+      "python": "Python basics",
+      "dataVisualization": "Data visualization"
+    }
+  },
+  "contact": {
+    "pageTitle": "Contact | Chadia Lfaliji",
+    "heading": "Let's connect!",
+    "intro": "I am currently seeking junior front-end development opportunities where I can apply my skills, contribute to a team and continue growing as a developer.",
+    "resume": "Resume",
+    "resumeUrl": "/documents/resume-chadia-lfaliji-en.pdf"
+  },
+  "footer": {
+    "codedBy": "Coded by",
+    "sourceCode": "source code available on",
+    "hostedOn": "and website hosted on"
+  }
+}

@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router";
+import { useTranslation } from "react-i18next";
 
 import dictionaryApp from "../assets/images/dictionary-search-engine.png";
 import weatherApp from "../assets/images/weather-search-engine.png";
@@ -11,6 +12,7 @@ import worldClockApp from "../assets/images/world-clock.png";
 import "./Projects.css";
 
 export default function Projects() {
+  const { t } = useTranslation();
   const { hash } = useLocation();
 
   useEffect(() => {
@@ -24,13 +26,9 @@ export default function Projects() {
   return (
     <div className="Projects">
       <header>
-        <title>Projects | Chadia Lfaliji</title>
-        <h1 className="mb-2">Featured projects</h1>
-        <p>
-          A selection of projects developed during my SheCodes front-end
-          development programme, showcasing my technical skills and progression
-          as a developer.
-        </p>
+        <title>{t("projects.pageTitle")}</title>
+        <h1 className="mb-2">{t("projects.heading")}</h1>
+        <p>{t("projects.intro")}</p>
       </header>
 
       <main className="mobile-resizing">
@@ -38,23 +36,19 @@ export default function Projects() {
           <div className="col-md-6 d-none d-md-block">
             <img
               src={dictionaryApp}
-              alt="Screenshot of SheCodes dictionary search engine project"
+              alt={t("projects.dictionary.alt")}
               className="img-fluid rounded"
             />
           </div>
 
           <div className="col-12 col-md-6 text-center text-md-start">
-            <h2 className="fs-4 mb-3">Dictionary Search Engine App</h2>
+            <h2 className="fs-4 mb-3"> {t("projects.dictionary.title")}</h2>
 
-            <p>
-              An interactive dictionary application that allows users to explore
-              word definitions, pronunciations, synonyms, examples and related
-              images through a single search.
-            </p>
+            <p>{t("projects.dictionary.description")}</p>
 
             <p className="project-technologies mb-4">
-              <strong>Technologies:</strong> HTML, CSS, JavaScript, React,
-              Bootstrap, Vite, Axios, SheCodes Dictionary API and Pixabay API.
+              <strong>{t("projects.technologies")}</strong>{" "}
+              {t("projects.dictionary.technologies")}
             </p>
 
             <a
@@ -62,9 +56,9 @@ export default function Projects() {
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-dark px-4 py-2"
-              title="Launch Dictionary Search Engine App"
+              title={t("projects.dictionary.launchTooltip")}
             >
-              Launch project 🚀
+              {t("projects.launchButton")} 🚀
             </a>
           </div>
         </div>
@@ -75,24 +69,19 @@ export default function Projects() {
           <div className="col-md-6 d-none d-md-block">
             <img
               src={weatherApp}
-              alt="Screenshot of SheCodes weather search engine project"
+              alt={t("projects.weather.alt")}
               className="img-fluid rounded"
             />
           </div>
 
           <div className="col-12 col-md-6 text-center text-md-start">
-            <h2 className="fs-4 mb-3">Weather Search Engine App</h2>
+            <h2 className="fs-4 mb-3">{t("projects.weather.title")}</h2>
 
-            <p>
-              An interactive weather application providing real-time weather
-              conditions, temperature, local time and multi-day forecasts for
-              cities worldwide.
-            </p>
+            <p>{t("projects.weather.description")}</p>
 
             <p className="project-technologies mb-4">
-              <strong>Technologies:</strong> HTML, CSS, JavaScript, React,
-              Bootstrap, Vite, Axios, SheCodes Weather API, Moment Timezone, TZ
-              Lookup and React Animated Weather.
+              <strong>{t("projects.technologies")}</strong>{" "}
+              {t("projects.weather.technologies")}
             </p>
 
             <a
@@ -100,9 +89,9 @@ export default function Projects() {
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-dark px-4 py-2"
-              title="Launch Weather Search Engine App"
+              title={t("projects.weather.launchTooltip")}
             >
-              Launch project 🚀
+              {t("projects.launchButton")} 🚀
             </a>
           </div>
         </div>
@@ -113,24 +102,19 @@ export default function Projects() {
           <div className="col-md-6 d-none d-md-block">
             <img
               src={responsiveLandingPageApp}
-              alt="Screenshot of SheCodes responsive landing page project"
+              alt={t("projects.landingpage.alt")}
               className="img-fluid rounded"
             />
           </div>
 
           <div className="col-12 col-md-6 text-center text-md-start">
-            <h2 className="fs-4 mb-3">Responsive Landing Page App</h2>
+            <h2 className="fs-4 mb-3"> {t("projects.landingpage.title")}</h2>
 
-            <p>
-              A responsive landing page combining modern web design with a
-              structured layout, intuitive navigation and a seamless experience
-              across different screen sizes.
-            </p>
+            <p>{t("projects.landingpage.description")}</p>
 
             <p className="project-technologies mb-4">
-              <strong>Technologies:</strong> HTML, CSS, CSS Grid, media queries
-              and Google Maps embeds, incorporating responsive design, semantic
-              HTML and SEO optimization.
+              <strong>{t("projects.technologies")}</strong>{" "}
+              {t("projects.landingpage.technologies")}
             </p>
 
             <a
@@ -138,9 +122,9 @@ export default function Projects() {
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-dark px-4 py-2"
-              title="Launch Responsive Landing Page App"
+              title={t("projects.landingpage.launchTooltip")}
             >
-              Launch project 🚀
+              {t("projects.launchButton")} 🚀
             </a>
           </div>
         </div>
@@ -154,24 +138,19 @@ export default function Projects() {
           <div className="col-md-6 d-none d-md-block">
             <img
               src={responsivePortfolioApp}
-              alt="Screenshot of SheCodes responsive portfolio project"
+              alt={t("projects.portfoliopage.alt")}
               className="img-fluid rounded"
             />
           </div>
 
           <div className="col-12 col-md-6 text-center text-md-start">
-            <h2 className="fs-4 mb-3">Responsive Portfolio App</h2>
+            <h2 className="fs-4 mb-3">{t("projects.portfoliopage.title")}</h2>
 
-            <p>
-              A responsive portfolio website showcasing projects, technical
-              skills and professional achievements through a clean and
-              accessible interface.
-            </p>
+            <p>{t("projects.portfoliopage.description")}</p>
 
             <p className="project-technologies mb-4">
-              <strong>Technologies:</strong> HTML, CSS, Bootstrap, Google Fonts
-              and Font Awesome, incorporating responsive design, multi-page
-              navigation and SEO optimization.
+              <strong>{t("projects.technologies")}</strong>{" "}
+              {t("projects.portfoliopage.technologies")}
             </p>
 
             <a
@@ -179,9 +158,9 @@ export default function Projects() {
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-dark px-4 py-2"
-              title="Launch Responsive Portfolio App"
+              title={t("projects.portfoliopage.launchTooltip")}
             >
-              Launch project 🚀
+              {t("projects.launchButton")} 🚀
             </a>
           </div>
         </div>
@@ -192,24 +171,19 @@ export default function Projects() {
           <div className="col-md-6 d-none d-md-block">
             <img
               src={challengeGeneratorApp}
-              alt="Screenshot of SheCodes AI daily challenge generator project"
+              alt={t("projects.challenge.alt")}
               className="img-fluid rounded"
             />
           </div>
 
           <div className="col-12 col-md-6 text-center text-md-start">
-            <h2 className="fs-4 mb-3">AI Daily Challenge Generator App</h2>
+            <h2 className="fs-4 mb-3">{t("projects.challenge.title")}</h2>
 
-            <p>
-              An AI-powered application that generates daily challenges to
-              inspire personal growth, creativity and motivation through an
-              interactive user experience.
-            </p>
+            <p>{t("projects.challenge.description")}</p>
 
             <p className="project-technologies mb-4">
-              <strong>Technologies:</strong> HTML, CSS, Vanilla JavaScript,
-              Axios and SheCodes AI API, incorporating AI prompt engineering and
-              DOM manipulation.
+              <strong>{t("projects.technologies")}</strong>{" "}
+              {t("projects.challenge.technologies")}
             </p>
 
             <a
@@ -217,9 +191,9 @@ export default function Projects() {
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-dark px-4 py-2"
-              title="Launch AI Daily Challenge Generator App"
+              title={t("projects.challenge.launchTooltip")}
             >
-              Launch project 🚀
+              {t("projects.launchButton")} 🚀
             </a>
           </div>
         </div>
@@ -230,23 +204,19 @@ export default function Projects() {
           <div className="col-md-6 d-none d-md-block">
             <img
               src={worldClockApp}
-              alt="Screenshot of SheCodes world clock project"
+              alt={t("projects.clock.alt")}
               className="img-fluid rounded"
             />
           </div>
 
           <div className="col-12 col-md-6 text-center text-md-start">
-            <h2 className="fs-4 mb-3">World Clock App</h2>
+            <h2 className="fs-4 mb-3">{t("projects.clock.title")}</h2>
 
-            <p>
-              A world clock application that allows users to explore the current
-              date and time across different cities and time zones worldwide.
-            </p>
+            <p>{t("projects.clock.description")}</p>
 
             <p className="project-technologies mb-4">
-              <strong>Technologies:</strong> HTML, CSS, Vanilla JavaScript,
-              Moment.js and Moment Timezone, incorporating DOM manipulation,
-              event handling and real-time updates.
+              <strong>{t("projects.technologies")}</strong>{" "}
+              {t("projects.clock.technologies")}
             </p>
 
             <a
@@ -254,9 +224,9 @@ export default function Projects() {
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-dark px-4 py-2"
-              title="Launch World Clock App"
+              title={t("projects.clock.launchTooltip")}
             >
-              Launch project 🚀
+              {t("projects.launchButton")} 🚀
             </a>
           </div>
         </div>

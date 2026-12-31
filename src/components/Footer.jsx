@@ -1,9 +1,13 @@
+import { useTranslation } from "react-i18next";
+
 import "./Footer.css";
 
 export default function Footer() {
+  const { t } = useTranslation();
+
   return (
     <footer className="Footer text-center px-3 py-4">
-      © {new Date().getFullYear()} | Coded by{" "}
+      © {new Date().getFullYear()} | {t("footer.codedBy")}{" "}
       <a
         href="https://www.linkedin.com/in/chadialfaliji/"
         target="_blank"
@@ -11,7 +15,7 @@ export default function Footer() {
       >
         Chadia Lfaliji
       </a>
-      , source code available on{" "}
+      , {t("footer.sourceCode")}{" "}
       <a
         href="https://github.com/Lfaliji/portfolio"
         target="_blank"
@@ -19,7 +23,7 @@ export default function Footer() {
       >
         GitHub
       </a>{" "}
-      and hosted on{" "}
+      {t("footer.hostedOn")}{" "}
       <a
         href="https://chadialfaliji.com/"
         target="_blank"

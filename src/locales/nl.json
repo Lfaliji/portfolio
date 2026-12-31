@@ -1,0 +1,106 @@
+{
+  "navigation": {
+    "portfolio": "Portfolio",
+    "toggleNavigation": "Navigatiemenu openen of sluiten",
+    "home": "Home",
+    "homeTooltip": "Startpagina",
+    "about": "Over mij",
+    "projects": "Projecten",
+    "contact": "Contact",
+    "toggleTheme": "Weergavethema wijzigen",
+    "switchToDark": "Donkere modus inschakelen",
+    "switchToLight": "Lichte modus inschakelen"
+  },
+  "home": {
+    "subtitle": "Junior front-end developer in België",
+    "contactButton": "Contacteer mij",
+    "contactTooltip": "Contacteer Chadia Lfaliji",
+    "aboutButton": "Over mij",
+    "aboutTooltip": "Meer over Chadia Lfaliji",
+    "projectsHeading": "Mijn traject als developer",
+    "projectsIntro": "Ontdek enkele projecten die ik tijdens mijn opleiding bij SheCodes heb ontwikkeld",
+    "projectsButton": "Bekijk de projecten en probeer de applicaties uit",
+    "projectsTooltip": "Ontdek mijn front-endprojecten"
+  },
+  "projects": {
+    "pageTitle": "Projecten | Chadia Lfaliji",
+    "heading": "Uitgelichte projecten",
+    "intro": "Een selectie van projecten die ik tijdens mijn front-endopleiding bij SheCodes heb ontwikkeld. Ze tonen mijn technische vaardigheden en mijn groei als developer.",
+    "technologies": "Technologieën:",
+    "launchButton": "Open project",
+    "dictionary": {
+      "title": "Online woordenboek",
+      "alt": "Screenshot van het online woordenboek",
+      "description": "Een interactief woordenboek waarmee je in één zoekopdracht de betekenis, uitspraak, synoniemen, voorbeeldzinnen en bijbehorende afbeeldingen van een woord kunt opzoeken.",
+      "technologies": "HTML, CSS, JavaScript, React, Bootstrap, Vite, Axios, SheCodes Dictionary API en Pixabay API.",
+      "launchTooltip": "Open het online woordenboek"
+    },
+    "weather": {
+      "title": "Weerapp",
+      "alt": "Screenshot van de weerapp",
+      "description": "Een interactieve weerapp waarmee je voor steden wereldwijd het actuele weer, de temperatuur, de lokale tijd en de weersvoorspellingen voor de komende dagen kunt raadplegen.",
+      "technologies": "HTML, CSS, JavaScript, React, Bootstrap, Vite, Axios, SheCodes Weather API, Moment Timezone, TZ Lookup en React Animated Weather.",
+      "launchTooltip": "Open de weerapp"
+    },
+    "landingpage": {
+      "title": "Responsive landingspagina",
+      "alt": "Screenshot van de responsive landingspagina",
+      "description": "Een responsive landingspagina met een modern webdesign, een overzichtelijke indeling en intuïtieve navigatie, die zich aanpast aan verschillende schermformaten.",
+      "technologies": "HTML, CSS, CSS Grid, media queries en geïntegreerde Google Maps-kaarten, met aandacht voor responsive design, semantische HTML en SEO.",
+      "launchTooltip": "Bekijk de responsive landingspagina"
+    },
+    "portfoliopage": {
+      "title": "Responsive portfolio",
+      "alt": "Screenshot van het responsive portfolio",
+      "description": "Een responsive portfoliowebsite waarop projecten, technische vaardigheden en professionele prestaties op een overzichtelijke en toegankelijke manier worden voorgesteld.",
+      "technologies": "HTML, CSS, Bootstrap, Google Fonts en Font Awesome, met aandacht voor responsive design, navigatie tussen meerdere pagina's en SEO.",
+      "launchTooltip": "Bekijk het responsive portfolio"
+    },
+    "challenge": {
+      "title": "AI-generator voor dagelijkse uitdagingen",
+      "alt": "Screenshot van de AI-generator voor dagelijkse uitdagingen",
+      "description": "Een interactieve applicatie die met behulp van AI dagelijkse uitdagingen genereert om persoonlijke groei, creativiteit en motivatie te stimuleren.",
+      "technologies": "HTML, CSS, Vanilla JavaScript, Axios en SheCodes AI API, met toepassing van prompt engineering en DOM-manipulatie.",
+      "launchTooltip": "Open de generator voor dagelijkse uitdagingen"
+    },
+    "clock": {
+      "title": "Wereldklok",
+      "alt": "Screenshot van de wereldklok",
+      "description": "Een wereldklok waarmee je de actuele datum en tijd in verschillende steden en tijdzones wereldwijd kunt raadplegen.",
+      "technologies": "HTML, CSS, Vanilla JavaScript, Moment.js en Moment Timezone, met DOM-manipulatie, event handling en realtime updates.",
+      "launchTooltip": "Open de wereldklok"
+    }
+  },
+  "about": {
+    "pageTitle": "Over mij | Chadia Lfaliji",
+    "heading": "Over mij",
+    "intro": "Ik ben een junior front-end developer, woon in België en heb een achtergrond in meertalige communicatie.",
+    "background": "Ik heb altijd graag nieuwe talen geleerd om mijn ideeën te verwoorden en contact te leggen met anderen. Voor mij is programmeren ook een taal: een taal waarmee ik ideeën via technologie tot leven kan brengen.",
+    "education": "Tijdens mijn opleiding bij SheCodes heb ik geleerd om responsive en interactieve webapplicaties te bouwen. Ik combineer graag creativiteit met logisch denken, ontdek met plezier nieuwe technologieën en daag mezelf uit.",
+    "motivation": "Ik wil graag blijven bijleren, samenwerken met ervaren developers en verder groeien als front-end developer.",
+    "toolkit": {
+      "heading": "Mijn technische vaardigheden",
+      "frontend": "Front-end development",
+      "tools": "Developmenttools en deployment",
+      "practices": "Webdevelopmenttechnieken",
+      "responsiveDesign": "Responsive webdesign",
+      "aiIntegration": "Integratie van AI-API's",
+      "seo": "Zoekmachineoptimalisatie (SEO)",
+      "additional": "Aanvullende kennis",
+      "python": "Basiskennis van Python",
+      "dataVisualization": "Datavisualisatie"
+    }
+  },
+  "contact": {
+    "pageTitle": "Contact | Chadia Lfaliji",
+    "heading": "Laten we kennismaken!",
+    "intro": "Ik ben momenteel op zoek naar een functie als junior front-end developer waarin ik mijn vaardigheden kan toepassen, een bijdrage kan leveren aan een team en mezelf verder kan ontwikkelen.",
+    "resume": "Cv",
+    "resumeUrl": "/documents/resume-chadia-lfaliji-nl.pdf"
+  },
+  "footer": {
+    "codedBy": "Ontwikkeld door",
+    "sourceCode": "broncode beschikbaar op",
+    "hostedOn": "en website gehost op"
+  }
+}

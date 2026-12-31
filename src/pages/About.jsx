@@ -1,52 +1,41 @@
+import { useTranslation } from "react-i18next";
+
 import "./About.css";
 import profilePhoto from "../assets/images/profile-picture.jpg";
 
 export default function About() {
+  const { t } = useTranslation();
+
   return (
     <main className="About container px-4 px-md-3 py-4 py-md-5">
-      <title>About Me | Chadia Lfaliji</title>
+      <title>{t("about.pageTitle")}</title>
       <section className="row align-items-start g-4 g-md-5 mb-5">
         <div className="col-md-8">
-          <h1>About me</h1>
-          <p>
-            I am a junior front-end developer based in Belgium, with a
-            background in multilingual communication.
-          </p>
+          <h1>{t("about.heading")}</h1>
+          <p>{t("about.intro")}</p>
 
-          <p>
-            I have always enjoyed learning new languages to express ideas and
-            connect with others. To me, coding is another language — one that
-            brings ideas to life through technology.
-          </p>
+          <p>{t("about.background")}</p>
 
-          <p>
-            Through SheCodes, I have developed practical skills in building
-            responsive and interactive web applications. I enjoy combining
-            creativity with logical thinking, exploring new technologies and
-            challenging myself.
-          </p>
+          <p>{t("about.education")}</p>
 
-          <p>
-            I am eager to continue learning, collaborate with experienced
-            developers and grow professionally in front-end development.
-          </p>
+          <p>{t("about.motivation")}</p>
         </div>
 
         <div className="col-md-4">
           <img
             src={profilePhoto}
-            alt="Chadia Lfaliji"
+            alt="picture of Chadia Lfaliji"
             className="profile-photo img-fluid"
           />
         </div>
       </section>
 
       <section className="technical-toolkit">
-        <h2 className="mb-2">My technical toolkit</h2>
+        <h2 className="mb-2">{t("about.toolkit.heading")}</h2>
 
         <div className="row g-4">
           <div className="col-md-6">
-            <h3>Front-end development</h3>
+            <h3>{t("about.toolkit.frontend")}</h3>
 
             <ul className="technology-list">
               <li>HTML + CSS</li>
@@ -58,7 +47,7 @@ export default function About() {
           </div>
 
           <div className="col-md-6">
-            <h3>Development tools & deployment</h3>
+            <h3>{t("about.toolkit.tools")}</h3>
 
             <ul className="technology-list">
               <li>Git</li>
@@ -71,22 +60,22 @@ export default function About() {
           </div>
 
           <div className="col-md-6">
-            <h3>Web development practices</h3>
+            <h3>{t("about.toolkit.practices")}</h3>
 
             <ul className="technology-list">
-              <li>Responsive web design</li>
+              <li>{t("about.toolkit.responsiveDesign")}</li>
               <li>REST APIs</li>
-              <li>AI API integration</li>
-              <li>SEO optimization</li>
+              <li>{t("about.toolkit.aiIntegration")}</li>
+              <li>{t("about.toolkit.seo")}</li>
             </ul>
           </div>
 
           <div className="col-md-6">
-            <h3>Additional knowledge</h3>
+            <h3>{t("about.toolkit.additional")}</h3>
 
             <ul className="technology-list">
-              <li>Python basics</li>
-              <li>Data visualization</li>
+              <li>{t("about.toolkit.python")}</li>
+              <li>{t("about.toolkit.dataVisualization")}</li>
             </ul>
           </div>
         </div>

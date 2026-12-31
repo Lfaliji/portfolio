@@ -1,15 +1,15 @@
+import { useTranslation } from "react-i18next";
+
 import "./Contact.css";
 
 export default function Contact() {
+  const { t } = useTranslation();
+
   return (
     <div className="Contact px-4 text-center">
-      <title>Contact | Chadia Lfaliji</title>
-      <h1>Let's connect! 🤝</h1>
-      <p>
-        I am currently seeking junior front-end development opportunities where
-        I can apply my skills, contribute to a team and continue growing as a
-        developer.
-      </p>
+      <title>{t("contact.pageTitle")}</title>
+      <h1>{t("contact.heading")} 🤝</h1>
+      <p>{t("contact.intro")}</p>
       <div className="row justify-content-center gx-4 gy-3 mt-3">
         <div className="col-md-auto ">
           <a
@@ -23,12 +23,12 @@ export default function Contact() {
         </div>
         <div className="col-md-auto ">
           <a
-            href="/documents/resume-chadia-lfaliji.pdf"
+            href={t("contact.resumeUrl")}
             target="_blank"
             rel="noopener noreferrer"
             className="contact-link"
           >
-            Resume
+            {t("contact.resume")}
           </a>
         </div>
         <div className="col-md-auto ">

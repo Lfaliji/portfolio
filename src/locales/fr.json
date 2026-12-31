@@ -1,0 +1,106 @@
+{
+  "navigation": {
+    "portfolio": "Portfolio",
+    "toggleNavigation": "Ouvrir ou fermer le menu de navigation",
+    "home": "Accueil",
+    "homeTooltip": "Page d'accueil",
+    "about": "À propos",
+    "projects": "Projets",
+    "contact": "Contact",
+    "toggleTheme": "Changer de thème",
+    "switchToDark": "Activer le mode sombre",
+    "switchToLight": "Activer le mode clair"
+  },
+  "home": {
+    "subtitle": "Développeuse front-end junior en Belgique",
+    "contactButton": "Me contacter",
+    "contactTooltip": "Contacter Chadia Lfaliji",
+    "aboutButton": "À propos de moi",
+    "aboutTooltip": "En savoir plus sur Chadia Lfaliji",
+    "projectsHeading": "Mon parcours de développeuse",
+    "projectsIntro": "Découvrez quelques-uns des projets que j'ai réalisés pendant ma formation en développement front-end chez SheCodes",
+    "projectsButton": "Voir les projets et tester les applications",
+    "projectsTooltip": "Découvrir mes projets de développement front-end"
+  },
+  "projects": {
+    "pageTitle": "Projets | Chadia Lfaliji",
+    "heading": "Mes projets",
+    "intro": "Découvrez quelques-uns des projets que j'ai réalisés pendant ma formation en développement front-end chez SheCodes. Ils illustrent mes compétences techniques et mon évolution en tant que développeuse.",
+    "technologies": "Technologies :",
+    "launchButton": "Ouvrir le projet",
+    "dictionary": {
+      "title": "Dictionnaire en ligne",
+      "alt": "Capture d'écran du dictionnaire en ligne",
+      "description": "Un dictionnaire interactif qui permet de retrouver, en une seule recherche, les définitions, la prononciation, les synonymes, des exemples d'utilisation et des images associés à un mot.",
+      "technologies": "HTML, CSS, JavaScript, React, Bootstrap, Vite, Axios, SheCodes Dictionary API et Pixabay API.",
+      "launchTooltip": "Ouvrir le dictionnaire en ligne"
+    },
+    "weather": {
+      "title": "Application météo",
+      "alt": "Capture d'écran de l'application météo",
+      "description": "Une application météo interactive qui permet de consulter la météo en temps réel, la température, l'heure locale et les prévisions des prochains jours pour des villes du monde entier.",
+      "technologies": "HTML, CSS, JavaScript, React, Bootstrap, Vite, Axios, SheCodes Weather API, Moment Timezone, TZ Lookup et React Animated Weather.",
+      "launchTooltip": "Ouvrir l'application météo"
+    },
+    "landingpage": {
+      "title": "Landing page responsive",
+      "alt": "Capture d'écran de la landing page responsive",
+      "description": "Une landing page au design moderne, avec une mise en page claire et une navigation intuitive, qui s'adapte aux différentes tailles d'écran.",
+      "technologies": "HTML, CSS, CSS Grid, media queries et intégration de cartes Google Maps, avec un travail sur le design responsive, le HTML sémantique et le référencement naturel (SEO).",
+      "launchTooltip": "Découvrir la landing page responsive"
+    },
+    "portfoliopage": {
+      "title": "Portfolio responsive",
+      "alt": "Capture d'écran du portfolio responsive",
+      "description": "Un portfolio responsive qui présente des projets, des compétences techniques et des réalisations professionnelles à travers une interface épurée et accessible.",
+      "technologies": "HTML, CSS, Bootstrap, Google Fonts et Font Awesome, avec un travail sur le design responsive, la navigation entre plusieurs pages et le référencement naturel (SEO).",
+      "launchTooltip": "Découvrir le portfolio responsive"
+    },
+    "challenge": {
+      "title": "Générateur de défis quotidiens avec l'IA",
+      "alt": "Capture d'écran du générateur de défis quotidiens avec l'IA",
+      "description": "Une application interactive qui utilise l'intelligence artificielle pour proposer des défis quotidiens et encourager le développement personnel, la créativité et la motivation.",
+      "technologies": "HTML, CSS, Vanilla JavaScript, Axios et SheCodes AI API, avec la conception de prompts et la manipulation du DOM.",
+      "launchTooltip": "Ouvrir le générateur de défis quotidiens"
+    },
+    "clock": {
+      "title": "Horloge mondiale",
+      "alt": "Capture d'écran de l'horloge mondiale",
+      "description": "Une horloge mondiale qui permet de consulter la date et l'heure locales dans différentes villes et différents fuseaux horaires à travers le monde.",
+      "technologies": "HTML, CSS, Vanilla JavaScript, Moment.js et Moment Timezone, avec la manipulation du DOM, la gestion des événements et les mises à jour en temps réel.",
+      "launchTooltip": "Ouvrir l'horloge mondiale"
+    }
+  },
+  "about": {
+    "pageTitle": "À propos | Chadia Lfaliji",
+    "heading": "À propos de moi",
+    "intro": "Je suis développeuse front-end junior, je vis en Belgique et j'ai une formation en communication multilingue.",
+    "background": "J'ai toujours aimé apprendre de nouvelles langues pour exprimer mes idées et échanger avec les autres. Pour moi, le code est un langage de plus, qui me permet de donner vie à mes idées grâce à la technologie.",
+    "education": "Grâce à ma formation chez SheCodes, j'ai appris à développer des applications web responsives et interactives. J'aime allier créativité et logique, découvrir de nouvelles technologies et me lancer de nouveaux défis.",
+    "motivation": "J'ai envie de continuer à apprendre, de travailler aux côtés de développeurs expérimentés et de progresser dans mon métier de développeuse front-end.",
+    "toolkit": {
+      "heading": "Mes compétences techniques",
+      "frontend": "Développement front-end",
+      "tools": "Outils de développement et de déploiement",
+      "practices": "Pratiques de développement web",
+      "responsiveDesign": "Design web responsive",
+      "aiIntegration": "Intégration d'API d'IA",
+      "seo": "Référencement naturel (SEO)",
+      "additional": "Connaissances complémentaires",
+      "python": "Bases de Python",
+      "dataVisualization": "Visualisation de données"
+    }
+  },
+  "contact": {
+    "pageTitle": "Contact | Chadia Lfaliji",
+    "heading": "Faisons connaissance !",
+    "intro": "Je recherche actuellement un poste de développeuse front-end junior qui me permettra de mettre mes compétences en pratique, de contribuer aux projets d'une équipe et de continuer à progresser.",
+    "resume": "CV",
+    "resumeUrl": "/documents/resume-chadia-lfaliji-fr.pdf"
+  },
+  "footer": {
+    "codedBy": "Développé par",
+    "sourceCode": "code source disponible sur",
+    "hostedOn": "et site hébergé sur"
+  }
+}

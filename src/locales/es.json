@@ -1,0 +1,106 @@
+{
+  "navigation": {
+    "portfolio": "Portfolio",
+    "toggleNavigation": "Abrir o cerrar el menú de navegación",
+    "home": "Inicio",
+    "homeTooltip": "Página de inicio",
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "contact": "Contacto",
+    "toggleTheme": "Cambiar el tema",
+    "switchToDark": "Activar el modo oscuro",
+    "switchToLight": "Activar el modo claro"
+  },
+  "home": {
+    "subtitle": "Desarrolladora front-end junior en Bélgica",
+    "contactButton": "Contacta conmigo",
+    "contactTooltip": "Contactar con Chadia Lfaliji",
+    "aboutButton": "Sobre mí",
+    "aboutTooltip": "Más información sobre Chadia Lfaliji",
+    "projectsHeading": "Mi trayectoria como desarrolladora",
+    "projectsIntro": "Descubre algunos de los proyectos que he desarrollado durante mi formación en desarrollo front-end en SheCodes",
+    "projectsButton": "Ver proyectos y probar las aplicaciones",
+    "projectsTooltip": "Descubrir mis proyectos de desarrollo front-end"
+  },
+  "projects": {
+    "pageTitle": "Proyectos | Chadia Lfaliji",
+    "heading": "Proyectos destacados",
+    "intro": "Descubre algunos de los proyectos que he desarrollado durante mi formación en desarrollo front-end en SheCodes. Reflejan mis competencias técnicas y mi evolución como desarrolladora.",
+    "technologies": "Tecnologías:",
+    "launchButton": "Abrir proyecto",
+    "dictionary": {
+      "title": "Diccionario online",
+      "alt": "Captura de pantalla del diccionario online",
+      "description": "Un diccionario interactivo que permite consultar, en una sola búsqueda, las definiciones, la pronunciación, los sinónimos, los ejemplos de uso y las imágenes relacionadas con una palabra.",
+      "technologies": "HTML, CSS, JavaScript, React, Bootstrap, Vite, Axios, SheCodes Dictionary API y Pixabay API.",
+      "launchTooltip": "Abrir el diccionario online"
+    },
+    "weather": {
+      "title": "App del tiempo",
+      "alt": "Captura de pantalla de la app del tiempo",
+      "description": "Una aplicación interactiva que permite consultar el tiempo en directo, la temperatura, la hora local y la previsión meteorológica para los próximos días en ciudades de todo el mundo.",
+      "technologies": "HTML, CSS, JavaScript, React, Bootstrap, Vite, Axios, SheCodes Weather API, Moment Timezone, TZ Lookup y React Animated Weather.",
+      "launchTooltip": "Abrir la app del tiempo"
+    },
+    "landingpage": {
+      "title": "Landing page responsive",
+      "alt": "Captura de pantalla de la landing page responsive",
+      "description": "Una landing page con un diseño moderno, una estructura clara y una navegación intuitiva que se adapta a distintos tamaños de pantalla.",
+      "technologies": "HTML, CSS, CSS Grid, media queries e integración de mapas de Google Maps, aplicando diseño responsive, HTML semántico y optimización SEO.",
+      "launchTooltip": "Ver la landing page responsive"
+    },
+    "portfoliopage": {
+      "title": "Portfolio responsive",
+      "alt": "Captura de pantalla del portfolio responsive",
+      "description": "Un portfolio responsive que presenta proyectos, competencias técnicas y logros profesionales mediante una interfaz sencilla y accesible.",
+      "technologies": "HTML, CSS, Bootstrap, Google Fonts y Font Awesome, aplicando diseño responsive, navegación entre páginas y optimización SEO.",
+      "launchTooltip": "Ver el portfolio responsive"
+    },
+    "challenge": {
+      "title": "Generador de retos diarios con IA",
+      "alt": "Captura de pantalla del generador de retos diarios con IA",
+      "description": "Una aplicación interactiva que utiliza la inteligencia artificial para proponer retos diarios y fomentar el crecimiento personal, la creatividad y la motivación.",
+      "technologies": "HTML, CSS, Vanilla JavaScript, Axios y SheCodes AI API, con diseño de prompts y manipulación del DOM.",
+      "launchTooltip": "Abrir el generador de retos diarios"
+    },
+    "clock": {
+      "title": "Reloj mundial",
+      "alt": "Captura de pantalla del reloj mundial",
+      "description": "Un reloj mundial que permite consultar la fecha y la hora actuales en distintas ciudades y zonas horarias de todo el mundo.",
+      "technologies": "HTML, CSS, Vanilla JavaScript, Moment.js y Moment Timezone, con manipulación del DOM, gestión de eventos y actualizaciones en tiempo real.",
+      "launchTooltip": "Abrir el reloj mundial"
+    }
+  },
+  "about": {
+    "pageTitle": "Sobre mí | Chadia Lfaliji",
+    "heading": "Sobre mí",
+    "intro": "Soy desarrolladora front-end junior, vivo en Bélgica y tengo formación en comunicación multilingüe.",
+    "background": "Siempre me ha gustado aprender idiomas para expresar mis ideas y conectar con otras personas. Para mí, programar es aprender otro lenguaje, uno que me permite dar vida a las ideas a través de la tecnología.",
+    "education": "Durante mi formación en SheCodes, he aprendido a desarrollar aplicaciones web interactivas con diseño responsive. Me gusta combinar la creatividad con el pensamiento lógico, descubrir nuevas tecnologías y ponerme a prueba.",
+    "motivation": "Tengo muchas ganas de seguir aprendiendo, trabajar con desarrolladores experimentados y crecer profesionalmente como desarrolladora front-end.",
+    "toolkit": {
+      "heading": "Mis competencias técnicas",
+      "frontend": "Desarrollo front-end",
+      "tools": "Herramientas de desarrollo y despliegue",
+      "practices": "Prácticas de desarrollo web",
+      "responsiveDesign": "Diseño web responsive",
+      "aiIntegration": "Integración de APIs de IA",
+      "seo": "Optimización SEO",
+      "additional": "Conocimientos adicionales",
+      "python": "Fundamentos de Python",
+      "dataVisualization": "Visualización de datos"
+    }
+  },
+  "contact": {
+    "pageTitle": "Contacto | Chadia Lfaliji",
+    "heading": "¡Hablemos!",
+    "intro": "Actualmente busco un puesto como desarrolladora front-end junior que me permita poner en práctica mis conocimientos, aportar valor a un equipo y seguir creciendo profesionalmente.",
+    "resume": "CV",
+    "resumeUrl": "/documents/resume-chadia-lfaliji-es.pdf"
+  },
+  "footer": {
+    "codedBy": "Desarrollado por",
+    "sourceCode": "código fuente disponible en",
+    "hostedOn": "y sitio web alojado en"
+  }
+}
